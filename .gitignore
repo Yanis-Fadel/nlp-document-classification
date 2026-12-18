@@ -1,0 +1,19 @@
+# Modèles entraînés et sorties (trop lourds pour GitHub)
+models/
+outputs/
+ner_out/
+ner_synth_*/
+ner_mix_*/
+*_checkpoints/
+*.safetensors
+*.bin
+*.joblib
+
+# Python / Jupyter
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
